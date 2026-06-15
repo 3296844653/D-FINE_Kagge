@@ -43,7 +43,7 @@ HybridEncoder:
   act: 'silu'
 
   use_hf_gate: True
-  hf_gate_init: -3.0
+  hf_gate_init: -2.0
   hf_gate_level: 0
   hf_return_indices: [1, 2, 3]
 
